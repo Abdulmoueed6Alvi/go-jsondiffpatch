@@ -1,0 +1,9 @@
+{
+  "name": "go-jsondiffpatch-js-compat",
+  "private": true,
+  "description": "Runs the same diffs in jsondiffpatch (JavaScript) so the Go tests can compare results.",
+  "type": "module",
+  "dependencies": {
+    "jsondiffpatch": "0.7.7"
+  }
+}
